@@ -53,6 +53,12 @@ Codex Cleaner gives your agent a simple, repeatable cleanup workflow without tur
 - Selenium and browser-driver caches
 - Tiny leftover Codex state temp files
 
+## Workstation Inspection Playbook
+
+For whole-drive cleanup, the skill also links to a [workstation cleanup playbook (Chinese)](codex-cleaner/references/workstation-cleanup.md). It covers redirected TEMP/TMP folders, verifying Remotion render copies, distinguishing generated browser caches from application data, and measuring actual free-space gains, with a case that recovered about 120 GB.
+
+These are agent-guided checks within the user's authorized scope, not new features of the bundled script. The script selects top-level children by modification time and deletes them recursively; inspect previewed targets before applying it. The playbook explains when file-level cleanup is needed instead.
+
 ## What It Protects
 
 By default, Codex Cleaner does **not** delete:
