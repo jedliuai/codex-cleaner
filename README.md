@@ -149,3 +149,9 @@ codex-cleaner/
 ## License
 
 MIT
+
+---
+
+<!-- jedliuai-footer -->
+Maintained by [Jed Liu](https://jedliuai.com/) — rebuilding work, life and creativity with AI.<br />
+More tools and tutorials: [jedliuai.com](https://jedliuai.com/)
